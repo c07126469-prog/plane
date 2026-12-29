@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Powder Run</title>
+<meta name="claude:search" content="A 3D plane racing game over a snowy mountain valley. You fly two laps through glowing rings against three rivals, skim the ground to carve trails in the snow, and can view the planes’ subdivision cages. An air race or flight game with ray-traced terrain.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<canvas id="c"></canvas><div id="hud"></div><div id="arrow"></div><div id="msg"></div><button id="snd" hidden>Music on</button>
+<div id="start"><h1>Powder Run</h1>
+<p>Two laps, twelve rings, three rivals. Fly low to carve the snow, but hit the ground or a rival and you explode.</p>
+<details><summary>Controls</summary><p>A / D or ← / →: turn. W or ↑: climb. S or ↓: dive. Scroll wheel: speed. Space: boost. Shift: brake.<br>M: music. F: full flight physics (S pulls up, A / D roll, Q / E rudder). V: subdivision level. R: restart. On touch, drag to steer. Esc or P: pause.</p></details>
+<div id="shop"></div><button id="go">Start race</button></div>
+<div id="pause" hidden><h1>Paused</h1><button id="resume">Resume</button><button id="again">Restart race</button><button id="home">Main menu and upgrades</button></div>
+<script src="game.js"></script>
+</body>
+</html>
